@@ -814,7 +814,7 @@ const MotionPaper = motion(Paper);
 const MotionButton = motion(Button);
 const MotionCard = motion(Card);
 
-const API_BASE_URL = 'https://empbackend-pj7o.onrender.com/api';
+const API_BASE_URL = 'https://projectbackend-18oy.onrender.com/api';
 
 interface ProjectAssignment {
   assign_id: number;

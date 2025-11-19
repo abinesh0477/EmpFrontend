@@ -1,7 +1,7 @@
 // src/services/api.ts
 import axios from 'axios';
 
-const API_BASE_URL = 'https://empbackend-pj7o.onrender.com/api';
+const API_BASE_URL = 'https://projectbackend-18oy.onrender.com/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
